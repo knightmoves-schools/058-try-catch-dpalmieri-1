@@ -6,9 +6,9 @@ public class Classroom{
         try
         {
             string message = members[memberIndex];
-        } catch(IndexOutOfRangeException)
+        } catch(IndexOutOfRangeException ex)
         {
-            return "Member not found";
+            return ex.Message;
         }
         return members[memberIndex];
     }
